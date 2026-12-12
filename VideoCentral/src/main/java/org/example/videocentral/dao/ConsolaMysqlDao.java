@@ -9,7 +9,7 @@ import org.example.videocentral.model.NuevaGeneracion;
 import org.example.videocentral.model.Retro;
 import org.example.videocentral.connection.ConexionBD;
 
-public class ConsolaMysqlDAO implements ConsolaDAO {
+public class ConsolaMysqlDao implements ConsolaDao {
     @Override
     public List<Consola> obtenerTodos() throws PersistenciaException {
         List<Consola> consolas = new ArrayList<>();
@@ -34,7 +34,7 @@ public class ConsolaMysqlDAO implements ConsolaDAO {
         int anio = rs.getInt("anio_adquisicion");
         boolean garantia = rs.getBoolean("tiene_garantia");
         String estado = rs.getString("estado");
-        Cliente cliente = "Arrendada".equals(estado) && rs.getString("rut") != null ? ClienteMysqlDAO.leerCliente(rs) : null;
+        Cliente cliente = "Arrendada".equals(estado) && rs.getString("rut") != null ? ClienteMysqlDao.leerCliente(rs) : null;
         boolean esRetro = rs.getString("formato_juego") != null;
         boolean esNueva = rs.getObject("capacidad_almacenamiento") != null;
         if (esRetro == esNueva) {

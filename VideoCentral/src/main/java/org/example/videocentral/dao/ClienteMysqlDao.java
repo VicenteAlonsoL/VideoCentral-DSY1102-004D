@@ -6,7 +6,7 @@ import java.util.List;
 import org.example.videocentral.model.Cliente;
 import org.example.videocentral.connection.ConexionBD;
 
-public class ClienteMysqlDAO implements ClienteDAO {
+public class ClienteMysqlDao implements ClienteDao {
     static Cliente leerCliente(ResultSet rs) throws SQLException {
         return new Cliente(rs.getString("rut"), rs.getString("nombre_completo"),
                 rs.getString("correo"), rs.getString("telefono"));
