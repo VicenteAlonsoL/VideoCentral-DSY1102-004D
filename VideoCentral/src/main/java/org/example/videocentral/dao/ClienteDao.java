@@ -1,4 +1,12 @@
 package org.example.videocentral.dao;
 
-public interface ClienteDao {
+import java.util.List;
+import org.example.videocentral.model.Cliente;
+
+public interface ClienteDAO {
+    List<Cliente> obtenerTodos() throws PersistenciaException;
+    Cliente buscarPorRut(String rut) throws PersistenciaException;
+    void insertar(Cliente cliente) throws PersistenciaException;
+    void actualizar(Cliente cliente) throws PersistenciaException;
+    void eliminar(String rut) throws PersistenciaException;
 }
