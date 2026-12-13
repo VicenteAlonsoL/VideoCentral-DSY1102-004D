@@ -8,5 +8,6 @@ module org.example.videocentral {
     requires java.sql;
 
     opens org.example.videocentral to javafx.fxml;
+    opens org.example.videocentral.controller to javafx.fxml;
     exports org.example.videocentral;
 }

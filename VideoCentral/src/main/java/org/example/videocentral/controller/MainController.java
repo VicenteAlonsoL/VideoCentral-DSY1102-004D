@@ -146,7 +146,7 @@ public class MainController {
     private void abrirFormularioCliente(boolean editar) {
         try {
             FXMLLoader loader = new FXMLLoader(getClass().getResource(
-                    "/org/example/videocentral/view/formulario-cliente.fxml"));
+                    "/org/example/videocentral/formulario-cliente.fxml"));
             MainController formulario = new MainController(repository);
             loader.setControllerFactory(clase -> formulario);
             Scene escena = new Scene(loader.load());
@@ -199,7 +199,7 @@ public class MainController {
     private void abrirFormulario(Consola consola) {
         try {
             FXMLLoader loader = new FXMLLoader(getClass().getResource(
-                    "/org/example/videocentral/view/formulario-consola.fxml"));
+                    "/org/example/videocentral/formulario-consola.fxml"));
             MainController formulario = new MainController(repository);
             loader.setControllerFactory(clase -> formulario);
             Scene escena = new Scene(loader.load());
